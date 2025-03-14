@@ -254,6 +254,7 @@ cc_library {
         "-Wno-implicit-fallthrough",
         "-Wno-missing-field-initializers",
         "-Wno-unused-parameter",
+        "-O3",
     ],
 
     afdo: true,
