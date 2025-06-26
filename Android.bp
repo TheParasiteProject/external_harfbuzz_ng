@@ -257,6 +257,9 @@ cc_library {
         "-O3",
     ],
 
+    lto: {
+        thin: true,
+    },
     lto_Instr100: true,
     afdo: true,
 }
